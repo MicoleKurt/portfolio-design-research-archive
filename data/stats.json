@@ -1,0 +1,29 @@
+{
+ "sessions": 5,
+ "events": 729,
+ "prompts": 27,
+ "tool_calls": 314,
+ "tool_errors": 10,
+ "commits": 39,
+ "dropped_commits": 10,
+ "decisions": 20,
+ "images_unique": 35,
+ "images": {
+  "dropped": 9,
+  "kept-redacted": 2,
+  "kept": 24
+ },
+ "removed": {
+  "events_side_project": 1205,
+  "blocks_side_project": 20,
+  "profile_picture_and_side_caption_events": 20
+ },
+ "first": "2026-08-18T13:26:42.836Z",
+ "last": "2026-11-11T03:43:37.217Z",
+ "blocks_total": 4108,
+ "blocks_off": 2934,
+ "blocks_nosite": 1103,
+ "blocks_nondesign": 21,
+ "events_nondesign_tools": 114,
+ "outputs_removed": 51
+}

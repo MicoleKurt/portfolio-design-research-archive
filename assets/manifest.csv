@@ -1,0 +1,36 @@
+image_hash,file,event,status,reason,regions_blacked_out
+f607757d4bb7,,e003-00080,dropped,not in previously kept set,0
+3e6b95d5fdf9,,e004-00009,dropped,not in previously kept set,0
+fe1385c838a7,img_0001_e004-00016.png,e004-00016,kept-redacted,1 text regions blacked out,1
+2cf80dd3d055,img_0002_e004-00047.png,e004-00047,kept,no matching text,0
+53f7d1029b71,img_0003_e004-00056.png,e004-00056,kept,no matching text,0
+4cc8eb1b431e,,e004-00062,dropped,not in previously kept set,0
+99bd198ac789,img_0004_e004-00083.png,e004-00083,kept,no matching text,0
+363b5ee304e7,img_0005_e004-00142.png,e004-00142,kept-redacted,no matching text,0
+782c4418b255,,e004-00149,dropped,not in previously kept set,0
+3811c8ab5699,,e004-00156,dropped,not in previously kept set,0
+b17c380b8968,img_0006_e004-00170.png,e004-00170,kept,no matching text,0
+5510d6a07b99,img_0007_e004-00175.png,e004-00175,kept,no matching text,0
+e3191f5f7946,img_0008_e004-00197.png,e004-00197,kept,no matching text,0
+55a4133cc46e,img_0009_e004-00205.png,e004-00205,kept,no matching text,0
+e03b532d7f12,img_0010_e004-00207.png,e004-00207,kept,no matching text,0
+32d00f1adae0,img_0011_e004-00225.png,e004-00225,kept,no matching text,0
+ee92a63bfcf5,img_0012_e004-00235.png,e004-00235,kept,no matching text,0
+2d771f2b82c5,img_0013_e004-00243.png,e004-00243,kept,no matching text,0
+f911c84c97c7,img_0014_e004-00256.png,e004-00256,kept,no matching text,0
+b7ac37c43cc2,img_0015_e004-00256.png,e004-00256,kept,no matching text,0
+220d58c47104,img_0016_e004-00256.png,e004-00256,kept,no matching text,0
+ee6b7da19f39,,e004-00256,dropped,not in previously kept set,0
+9e900a199003,img_0017_e004-00258.png,e004-00258,kept,no matching text,0
+5db294e4c07c,img_0018_e004-00258.png,e004-00258,kept,no matching text,0
+8778a04c5dd5,,e004-00258,dropped,not in previously kept set,0
+d0db4e1605fa,img_0019_e004-00260.png,e004-00260,kept,no matching text,0
+df1dd6229bd3,,e004-00260,dropped,not in previously kept set,0
+c81fbf649c83,,e004-00260,dropped,not in previously kept set,0
+05b516b122f2,img_0020_e004-00270.png,e004-00270,kept,no matching text,0
+99fd81ab9543,img_0021_e004-00289.png,e004-00289,kept-redacted,1 text regions blacked out,1
+ecf532c6e4a6,img_0022_e004-00317.png,e004-00317,kept,no matching text,0
+cdf7df43d40a,img_0023_e004-00319.png,e004-00319,kept,no matching text,0
+c57243138645,img_0024_e004-00319.png,e004-00319,kept,no matching text,0
+10f5487e63b1,img_0025_e004-00321.png,e004-00321,kept,no matching text,0
+45fb050996c4,img_0026_e004-00323.png,e004-00323,kept,no matching text,0
